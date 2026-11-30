@@ -8,6 +8,62 @@ const PROFILE = {
 
 const PROJECTS = [
   {
+    id: "analog-solar-tracker",
+    title: "Automatic Analog Solar Tracker",
+    term: "Semester 3 · EN2091 Project",
+    year: "2026",
+    category: ["Analog Electronics", "Control Systems", "PCB & Hardware", "Group Project"],
+    status: "Completed Prototype",
+    summary:
+      "Microcontroller-free single-axis solar tracker using dual BPW34 photodiodes, TL074 instrumentation and analog PID stages, a 1 kHz PWM speed path with comparator direction control, a MOSFET H-bridge driving a 12 V worm-gear motor, and a custom Altium PCB in a 3D-printed PLA+ enclosure.",
+    myContribution:
+      "Analog circuit design and schematic design, along with shared breadboard prototyping, hardware realization, and final testing.",
+    contributors: [
+      {
+        name: "N.D. De Silva",
+        role: "Circuit & Schematic Design, Hardware & Testing",
+        url: "https://github.com/nisal-desilva"
+      },
+      {
+        name: "Y.V. Gunawardana",
+        role: "Enclosure & Schematic Design, Hardware & Testing",
+        url: "https://github.com/Yenumi"
+      },
+      {
+        name: "I.A. Gunawardena",
+        role: "Component Selection & Circuit Simulations, Hardware & Testing",
+        url: "https://github.com/isula2004"
+      },
+      {
+        name: "J.A.D.P. Piniwan",
+        role: "Circuit Design & PCB Routing, Hardware & Testing",
+        url: "https://github.com/piniwanjayasuriya-commits"
+      }
+    ],
+    techStack: [
+      "Analog PID Control",
+      "TL074 Op-Amps",
+      "BPW34 Photodiodes",
+      "MOSFET H-Bridge",
+      "Altium Designer",
+      "LTspice",
+      "SolidWorks (PLA+)"
+    ],
+    highlights: [
+      "Achieved zero steady-state pointing error under a fixed light source with tuned analog PID gains (Kp ≈ 1.6, Ki ≈ 368 s⁻¹)",
+      "Measured ~50 mA idle supply current and up to ~120 mA during tracking from regulated ±12 V rails (18650 battery pack)",
+      "Identified future upgrades including weatherproofing, solar battery charging, end-stop limit switches, low-light behavior, and dual-axis tracking"
+    ],
+    githubUrl: "", // Add GitHub repo URL if you have one for this project
+    videos: [
+      // Example: { label: "Tracker Demo", url: "https://youtu.be/YOUR_VIDEO_ID" }
+    ],
+    images: [
+      // Example once uploaded to assets/analog-solar-tracker/:
+      // { src: "assets/analog-solar-tracker/final_prototype.jpg", caption: "Completed analog solar tracker prototype" }
+    ]
+  },
+  {
     id: "zone-noise-monitor",
     title: "Z.O.N.E. — Zonal Observer for Noise Evaluation",
     term: "Semester 2 · EN1190 Group Project",
