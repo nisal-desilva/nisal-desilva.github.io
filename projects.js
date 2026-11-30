@@ -55,7 +55,11 @@ const PROJECTS = [
       "Estimated prototype BOM of 28,580 LKR (~42,870 LKR small-scale unit price with 50% markup); future work includes slimmer speaker/enclosure (<60 mm) and direction sensing"
     ],
     githubUrl: "https://github.com/nisal-desilva/ZONE_by_EIGENSS",
-    videos: [],
+    videos: [
+      { label: "Product Functionality", url: "https://youtu.be/Lzxo4eVx1vI?si=kTWgu-562Wmc5gsK" },
+      { label: "Mobile Application", url: "https://youtu.be/krePlFH0dU4?si=mBYLuFB5Yq9Pesvu" },
+      { label: "Demonstration", url: "https://youtu.be/_gyFG2sRSwo?si=zq7Iy70Opn4xorA_" }
+    ],
     images: [
       
       { src: "assets/zone-noise-monitor/initial_design.jpeg", caption: "Initial Handsketches" },
@@ -97,7 +101,10 @@ const PROJECTS = [
       "Noted limits: complete darkness (non-IR camera), reflective spectacles, and camera distance"
     ],
     githubUrl: "https://github.com/nisal-desilva/Driver_Drowsiness_Detection", // Leave empty when no repo exists
-    videoUrl: "",  // Optional YouTube watch/embed URL
+    videos: [
+      { label: "Prototype Demonstration", url: "https://youtu.be/79d__EV8C3w?si=4DM_LB9XS-uMT2Cw" },
+      { label: "Final Presentation", url: "https://youtu.be/25qhHB51Hf8?si=TKtCUfDrDQ3yD5Zr" }
+    ],
     images: [
       {
         src: "assets/driver-drowsiness-pi/Basic_Circuit_Diagram.jpg",
