@@ -8,6 +8,61 @@ const PROFILE = {
 
 const PROJECTS = [
   {
+    id: "ei-chat-sdr",
+    title: "Ei Chat — Off-Grid Encrypted SDR Group Chat",
+    term: "Semester 3 · EN2130 Group Project",
+    year: "2026",
+    category: ["SDR & RF", "Networking", "Security", "Group Project"],
+    status: "Completed",
+    summary:
+      "Seven-layer, four-user off-grid desktop chat application (text, photos, voice notes, video, and files) running directly over 4× ANTSDR E200 SDRs with DQPSK, FDMA + time-slotted receiver hopping, Selective Repeat ARQ, and X25519 + AES-256-GCM encryption.",
+    myContribution:
+      "Frames, data packetization, and throughput analysis: 2068-byte fixed frame format, 64-bit sliding sync detector, additive LFSR scrambler, CRC-32 checks, record segmentation, and link/airtime throughput modeling.",
+    contributors: [
+      {
+        name: "N.D. De Silva (240099A)",
+        role: "Framing, Packetization, Scrambling/CRC & Throughput",
+        url: "https://github.com/nisal-desilva"
+      },
+      {
+        name: "J.A.D.P. Piniwan (240514U)",
+        role: "Physical Layer & RF (GNU Radio DQPSK, Sync, ANTSDR E200)",
+        url: "https://github.com/piniwanjayasuriya-commits"
+      },
+      {
+        name: "Y.V. Gunawardana (240202L)",
+        role: "Reliable Delivery & Timing (Selective Repeat ARQ, SACK, RTO)",
+        url: "https://github.com/Yenumi"
+      },
+      {
+        name: "I.A. Gunawardena (240204U)",
+        role: "Multiple Access & Security (FDMA Hopping, Beacon Sync, E2EE)",
+        url: "https://github.com/isula2004"
+      }
+    ],
+    techStack: [
+      "GNU Radio 3.10",
+      "ANTSDR E200 (AD9361)",
+      "Python 3 & PyQt5",
+      "ZeroMQ & XML-RPC",
+      "DQPSK & RRC",
+      "Selective Repeat ARQ",
+      "X25519 / AES-256-GCM"
+    ],
+    highlights: [
+      "Cut hardware two-board RTT from 2.53 s to 0.38 s by eliminating Windows buffer bloat with sample-counted TX pacing; verified 6 m+ 4-user indoor operation",
+      "Fixed 2068-byte frames (500 kbit/s raw DQPSK) with 9-bit LFSR scrambling, CRC-32, and Selective Repeat ARQ (14×–42× Stop-and-Wait throughput in calibrated simulation)",
+      "20 MHz-spaced FDMA with 1.5 s receiver-hopping slots, over-the-air beacon clock sync, TOFU key pinning, and --sim software-channel testing"
+    ],
+    githubUrl: "",
+    videos: [],
+    images: [
+      // Example once uploaded:
+      // { src: "assets/ei-chat/ui-connection-details.jpg", caption: "Ei Chat UI and live Connection Details" },
+      // { src: "assets/ei-chat/grc-constellation.jpg", caption: "GNU Radio flowgraph and QPSK constellation" }
+    ]
+  },
+  {
     id: "usb-power-uart-module",
     title: "USB-C Power & Logic Breakout Module",
     term: "Individual Project",
