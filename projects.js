@@ -54,13 +54,17 @@ const PROJECTS = [
       "Measured ~50 mA idle supply current and up to ~120 mA during tracking from regulated ±12 V rails (18650 battery pack)",
       "Identified future upgrades including weatherproofing, solar battery charging, end-stop limit switches, low-light behavior, and dual-axis tracking"
     ],
-    githubUrl: "", // Add GitHub repo URL if you have one for this project
+    githubUrl: "https://github.com/isula2004/Analog-Solar-Tracker", // Add GitHub repo URL if you have one for this project
     videos: [
-      // Example: { label: "Tracker Demo", url: "https://youtu.be/YOUR_VIDEO_ID" }
+      { label: "Product Functionality", url: "https://www.youtube.com/shorts/CiMvVvScDIE" }
     ],
     images: [
-      // Example once uploaded to assets/analog-solar-tracker/:
-      // { src: "assets/analog-solar-tracker/final_prototype.jpg", caption: "Completed analog solar tracker prototype" }
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-thumb.jpeg", caption: "Final Product" },
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-prototype.jpeg", caption: "Breadboard Prototype" },
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-pcb.jpeg", caption: "PCB" },
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-enclosure.png", caption: "Enclosure Design" },
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-progress.jpeg", caption: "Team in work" },
+      { src: "assets/analog-solar-tracker/automatic-analog-solar-tracker-team.jpeg", caption: "Team" }
     ]
   },
   {
