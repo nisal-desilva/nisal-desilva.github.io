@@ -8,6 +8,45 @@ const PROFILE = {
 
 const PROJECTS = [
   {
+    id: "usb-power-uart-module",
+    title: "USB-C Power & Logic Breakout Module",
+    term: "Individual Project",
+    year: "2026",
+    category: ["PCB & Hardware", "Mechanical CAD", "Individual Project"],
+    status: "CAD Complete (Pending Fab)",
+    summary:
+      "Compact USB-C power and UART/logic breakout board designed in Altium Designer 23.9.2 alongside a matching 3D-printable base enclosure in SolidWorks 2026 for batch fabrication and ECAD/MCAD co-design practice.",
+    myContribution:
+      "End-to-end schematic capture, differential USB routing, DRC verification, 3D STEP export, and SolidWorks enclosure modeling with assembly clearance checks.",
+    contributors: [
+      {
+        name: "N.D. De Silva",
+        role: "ECAD & MCAD Design",
+        url: "https://github.com/nisal-desilva"
+      }
+    ],
+    techStack: [
+      "Altium Designer 23.9.2",
+      "SolidWorks 2026",
+      "MCP2221A-I/SL",
+      "AMS1117-3.3",
+      "Molex USB-C 217179-0001",
+      "STEP / 3D CAD"
+    ],
+    highlights: [
+      "Routed 47.88 × 26.80 mm PCB with ground pour, USB_DP/DN differential pairs, 0 DRC errors, and Power_UART_PCB.step export",
+      "Modeled USB_Enclosure_Base.SLDPRT (51.88 × 30.80 mm tray, 10.00 × 4.60 mm USB-C cutout) with four cylindrical standoffs to clear ~0.81 mm header pin protrusion",
+      "Deferred batch fabrication, post-print J1/P1 fit checks, and the slip-on lid until hardware verification"
+    ],
+    githubUrl: "https://github.com/nisal-desilva/USB_Power_UART_Module",
+    videos: [],
+    images: [
+      // Example once uploaded:
+      // { src: "assets/usb-power-uart-module/pcb-3d.jpg", caption: "Altium 3D PCB / STEP export" },
+      // { src: "assets/usb-power-uart-module/enclosure-assembly.jpg", caption: "SolidWorks base enclosure and clearance check" }
+    ]
+  },
+  {
     id: "analog-solar-tracker",
     title: "Automatic Analog Solar Tracker",
     term: "Semester 3 · EN2091 Project",
