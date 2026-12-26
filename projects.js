@@ -55,11 +55,16 @@ const PROJECTS = [
       "20 MHz-spaced FDMA with 1.5 s receiver-hopping slots, over-the-air beacon clock sync, TOFU key pinning, and --sim software-channel testing"
     ],
     githubUrl: "",
-    videos: [],
+    videos: [
+      { label: "Live Demo (YouTube Short)", url: "https://www.youtube.com/shorts/VKeidRMyECk" }
+    ],
     images: [
-      // Example once uploaded:
-      // { src: "assets/ei-chat/ui-connection-details.jpg", caption: "Ei Chat UI and live Connection Details" },
-      // { src: "assets/ei-chat/grc-constellation.jpg", caption: "GNU Radio flowgraph and QPSK constellation" }
+      { src: "assets/ei-chat/hero-overview.webp", caption: "Off-grid 4-SDR group chat overview" },
+      { src: "assets/ei-chat/architecture-hopping.webp", caption: "7-layer stack and 1.5 s receiver-hopping turns" },
+      { src: "assets/ei-chat/ui-6m-test.webp", caption: "Direct chat, 6 m test photo, and TOFU key notice" },
+      { src: "assets/ei-chat/ui-group-chat.webp", caption: "Group chat with PDF transfer and photo sharing" },
+      { src: "assets/ei-chat/connection-details.webp", caption: "Live RTT (~503–531 ms), SACK/ARQ, and key codes" },
+      { src: "assets/ei-chat/gnuradio-flowgraph.webp", caption: "GNU Radio DQPSK flowgraph with ZMQ & XML-RPC" }
     ]
   },
   {
